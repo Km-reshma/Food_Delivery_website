@@ -9,3 +9,60 @@ Example:
 :root → means the main/root element of the page. like <html> tag is root element
 --primary-color → is a variable.
 blue → is the value of that variable.
+
+
+-----------------------------------------------------------------------
+These two properties are usually used with position: absolute to place an element.
+
+use in cart-icon .cart-value:
+top: 50%;
+right: -10px;
+
+1. top: 50%; :->It moves the element 50% down from the top of its parent.
+
+top: 50%; So the element starts around the middle vertically.
+
+2. right: -10px;  -: it moves the element 10px outside the right side of the parent.
+
+right: -10px; he negative value means outside.
+
+In your cart example
+.cart-icon {
+    position: relative;
+}
+
+.cart-value {
+    position: absolute;
+    top: 50%;
+    right: -10px;
+}
+
+This can place the cart number badge around the right-middle side of the cart icon:
+
+       🛒
+        └── 🔴 2
+
+---------------------------------------------------------------------------------------------------------
+
+This is a CSS media query. It is used to make your website responsive on smaller screens.
+
+@media screen and (max-width: 780px) {
+    
+}
+
+Simple meaning, If the screen width is 780px or smaller, apply the CSS written inside { }.
+
+For example:
+@media screen and (max-width: 780px) {
+    .navbar {
+        display: none;
+    }
+}
+
+This means:
+💻 Screen bigger than 780px → navbar is visible
+📱 Screen 780px or smaller → navbar is hidden
+
+Why use it? -> Because a website may look good on a laptop but not fit properly on a phone.
+
+      
