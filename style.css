@@ -21,7 +21,7 @@ body{
 }
 
 
-/* Basic Styling */
+/* Basic Styling-------------------------------------------- */
 
 a{
     font-size:1.1rem;
@@ -40,6 +40,10 @@ li{
 
 .between{
     justify-content: space-between;
+}
+
+.gap-2{
+    gap: 2rem;
 }
 
 .gap-3{
@@ -78,11 +82,51 @@ li{
     font-size: 1.1rem;
     color:var(--pure-white);
     box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+    transition: .5s;                                       /*Without transition → blue → red happens instantly.
+                                                            With transition → blue → red happens smoothly in 0.3 seconds.*/
+
+}
+
+.btn:hover{
+    background: var(--lead);
+
 }
 
 
+.cart-icon{
+    color: var(--lead);
+    font-size: 1.3rem;
+    position: relative;
+}
 
 
+/*cart value "0" styling -> the small circle showing 2 or 5 on a shopping cart icon.*/
+
+.cart-icon .cart-value{
+    position: absolute;                                  /*  Places the cart value badge at a specific position relative to a positioned parent(cart-value). */
+    top: 50%;
+    right: -10px;
+    font-size: .85rem;
+    width: 20px;
+    aspect-ratio: 1;                                     /*Makes the height equal to the width.*/
+    border-radius: 100vw;
+    background: var(--gold-finger);
+    text-align: center;
+    line-height : 20px;                                  /*Makes the number vertically centered inside the 20px-high circle.*/
+
+}
+
+
+.desktop-action .hamburger{
+    font-family:1.5rem;
+    display:none;
+
+}
+
+
+.mobile-menu{
+    display:none;                                    /*not show at desktop screen means hide fro the desktop screen*/
+}
 
 /* Section Styling  */
 
@@ -100,3 +144,34 @@ li{
 
 
 /* Media Queries */
+
+@media screen and (max-width: 780px){
+
+    .navlist,                                      /*when we decrese the size of the screen then navlist and action btn (signin) is not display*/
+    .desktop-action .btn{
+        display: none;
+    }
+
+    /* to the hamburger (bar)*/
+
+    .desktop-action .hamburger{
+        display:block;
+    }
+
+    .mobile-menu{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translateX( -50%);
+        width:20rem;
+        padding:2rem;
+        background: var(--pure-white);
+        border: .1rem solid var(--gold-finger);
+        border-radius: 2rem;
+    }
+}
