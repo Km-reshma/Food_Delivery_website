@@ -12,13 +12,13 @@
 
     <!-- Header Part -->
     <header>
-        <nav class="navbar">
+        <!-- Navigation bar created -->
+        <nav class="navbar flex between wrapper">
+
             <a href="#" class="logo">Foodie.</a>
 
-            <ul class="navlist">
-                <li> 
-                    <a href="#">Home</a>
-                </li>
+            <!-- DESKTOP MENU -->
+            <ul class="navlist flex gap-3 ">
                 <li> 
                     <a href="#">Home</a>
                 </li>
@@ -36,16 +36,17 @@
                 </li>
             </ul>
 
+            <div class="desktop-action flex gap-2" >
 
-            <div class="desktop-action">
-                
                 <a href="#" class="cart-icon">
                     <i class="fa-solid fa-cart-flatbed-suitcase"></i>
                     <span class="cart-value">0</span>
                 </a>
 
                 <a href="#" class="btn">
-                    Sign in <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    Sign in
+                    &nbsp;                         <!--non-breaking space is used space between signin and icon  -->
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
                 </a>
 
                 <a class="hamburgers">
@@ -53,6 +54,25 @@
                 </a>
 
             </div>
+
+             <!-- MOBILE MENU -->
+             <ul class="mobile-menu ">
+                <li> 
+                    <a href="#">Home</a>
+                </li>
+                <li> 
+                    <a href="#"> Menu</a>
+                </li>
+                <li> 
+                    <a href="#">Services</a>
+                </li>
+                <li> 
+                    <a href="#">About Us</a>
+                </li>
+                <li> 
+                    <a href="#">Contact Us</a>
+                </li>
+            </ul>
 
             
 
