@@ -1,0 +1,11 @@
+1. In CSS, :root is commonly used to create CSS variables.
+Why? If you want to change your website's main color later, you only change it once:not to change everywhere.
+Example:
+:root {
+    --primary-color: blue;
+    --text-color: black;
+    --bg-color: white;
+}
+:root → means the main/root element of the page. like <html> tag is root element
+--primary-color → is a variable.
+blue → is the value of that variable.
